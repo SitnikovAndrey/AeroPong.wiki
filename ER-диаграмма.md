@@ -1,0 +1,1 @@
+![диаграмма](http://upload.akusherstvo.ru/image860388.png)
